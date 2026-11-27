@@ -45,14 +45,27 @@ $ arithmage --help
 <img src="assets/headers/stack-crt.svg" alt="> stack">
 
 ![Python](https://img.shields.io/badge/Python-0b0618?style=for-the-badge&logo=python&logoColor=c084fc)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b0618?style=for-the-badge&logo=typescript&logoColor=c084fc)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b0618?style=for-the-badge&logo=javascript&logoColor=c084fc)
+![Go](https://img.shields.io/badge/Go-0b0618?style=for-the-badge&logo=go&logoColor=c084fc)
+![Rust](https://img.shields.io/badge/Rust-0b0618?style=for-the-badge&logo=rust&logoColor=c084fc)
+![Haskell](https://img.shields.io/badge/Haskell-0b0618?style=for-the-badge&logo=haskell&logoColor=c084fc)
+![C++](https://img.shields.io/badge/C++-0b0618?style=for-the-badge&logo=cplusplus&logoColor=c084fc)
+<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-0b0618?style=for-the-badge&logo=pytorch&logoColor=c084fc)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0b0618?style=for-the-badge&logo=huggingface&logoColor=c084fc)
-![LLMs](https://img.shields.io/badge/LLMs_%26_Agents-0b0618?style=for-the-badge&logo=openai&logoColor=c084fc)
+![LLMs & Agents](https://img.shields.io/badge/LLMs_%26_Agents-0b0618?style=for-the-badge&logo=openai&logoColor=c084fc)
+<br>
+![AWS](https://img.shields.io/badge/AWS-0b0618?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform-0b0618?style=for-the-badge&logo=terraform&logoColor=c084fc)
 ![Docker](https://img.shields.io/badge/Docker-0b0618?style=for-the-badge&logo=docker&logoColor=c084fc)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0b0618?style=for-the-badge&logo=kubernetes&logoColor=c084fc)
-![AWS](https://img.shields.io/badge/Cloud-0b0618?style=for-the-badge&logo=amazonwebservices&logoColor=c084fc)
+![Node.js](https://img.shields.io/badge/Node.js-0b0618?style=for-the-badge&logo=nodedotjs&logoColor=c084fc)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0618?style=for-the-badge&logo=postgresql&logoColor=c084fc)
+![Redis](https://img.shields.io/badge/Redis-0b0618?style=for-the-badge&logo=redis&logoColor=c084fc)
+![Kafka](https://img.shields.io/badge/Kafka-0b0618?style=for-the-badge&logo=apachekafka&logoColor=c084fc)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0618?style=for-the-badge&logo=githubactions&logoColor=c084fc)
 ![Linux](https://img.shields.io/badge/Linux-0b0618?style=for-the-badge&logo=linux&logoColor=c084fc)
-![C++](https://img.shields.io/badge/C++-0b0618?style=for-the-badge&logo=cplusplus&logoColor=c084fc)
 
 ---
 
