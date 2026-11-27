@@ -20,20 +20,20 @@ $ arithmage --help
 
 ---
 
-<img src="assets/headers/ai_engineering.svg" alt="> ai_engineering" height="48">
+<img src="assets/headers/ai_engineering.svg" alt="> ai_engineering">
 
 - LLM-powered products built for production, not demos: retrieval, tool use, structured output, streaming.
 - Agent systems with clear boundaries: orchestration, sub-agents, human-in-the-loop, auditable decisions.
 - Evaluation first: golden sets, LLM-as-judge with calibration, regression gates in CI.
 - Safety and cost control: guardrails, prompt-injection defense, caching, model routing, token budgets.
 
-<img src="assets/headers/machine_learning.svg" alt="> machine_learning" height="48">
+<img src="assets/headers/machine_learning.svg" alt="> machine_learning">
 
 - From raw data to served model: feature pipelines, training, fine-tuning, offline and online evaluation.
 - Statistical rigor: baselines, controls, significance. A result is not a result until it beats random.
 - MLOps: reproducible runs, versioned data and models, monitoring for drift and quality.
 
-<img src="assets/headers/solutions_architecture.svg" alt="> solutions_architecture" height="48">
+<img src="assets/headers/solutions_architecture.svg" alt="> solutions_architecture">
 
 - Distributed systems for regulated, high-availability environments (banking-grade).
 - Architecture that survives contact with reality: SLOs, failure modes, observability, migrations.
@@ -42,7 +42,7 @@ $ arithmage --help
 
 ---
 
-<img src="assets/headers/stack.svg" alt="> stack" height="48">
+<img src="assets/headers/stack.svg" alt="> stack">
 
 ![Python](https://img.shields.io/badge/Python-0b0618?style=for-the-badge&logo=python&logoColor=c084fc)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0b0618?style=for-the-badge&logo=pytorch&logoColor=c084fc)
@@ -56,7 +56,7 @@ $ arithmage --help
 
 ---
 
-<img src="assets/headers/origin.svg" alt="$ cat origin.log" height="48">
+<img src="assets/headers/origin.svg" alt="$ cat origin.log">
 
 Before I knew software engineering was a profession, I was writing quests and websites for
 **Tibia** and sharing them on forums for free. That is where I learned to code, and where I
