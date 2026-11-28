@@ -93,9 +93,9 @@ My first interview for a job abroad started like this:
 > — Damn. Me too.
 
 Seven days later I was asked to move to Europe to work at a major bank. I had never been on a
-plane, never left my home state, and never had the money for a premium account.
+plane, never left my home state, and never had the money for a premium account on Tibia.
 
 That door, and a lot of studying, took me through several countries and from junior to
-principal.
+principal SWE.
 
 <sub>`// Brazil · built in the open · no premium account required`</sub>
